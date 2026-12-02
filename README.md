@@ -115,27 +115,8 @@ o	F
 5.	Verify that F = 1 whenever B and D are equal.
 6.	Verify that F = 0 whenever B and D are different.
 The waveform should agree with the truth table.
-```
-A=0 B=0 C=0 D=0 F=1
-A=0 B=0 C=0 D=1 F=0
-A=0 B=0 C=1 D=0 F=1
-A=0 B=0 C=1 D=1 F=0
-A=0 B=1 C=0 D=0 F=0
-A=0 B=1 C=0 D=1 F=1
-A=0 B=1 C=1 D=0 F=0
-A=0 B=1 C=1 D=1 F=1
-A=1 B=0 C=0 D=0 F=1
-A=1 B=0 C=0 D=1 F=0
-A=1 B=0 C=1 D=0 F=1
-A=1 B=0 C=1 D=1 F=0
-A=1 B=1 C=0 D=0 F=0
-A=1 B=1 C=0 D=1 F=1
-A=1 B=1 C=1 D=0 F=0
-A=1 B=1 C=1 D=1 F=1
-$finish called from file "tb.v", line 71.
-$finish at simulation time                  160
-           V C S   S i m u l a t i o n   R e p o r t
-```
+<img width="1051" height="507" alt="image" src="https://github.com/user-attachments/assets/3d5cdfe1-e989-43cd-9c0b-887bfd781819" />
+
  
 ### Expected Result
 The Boolean function
