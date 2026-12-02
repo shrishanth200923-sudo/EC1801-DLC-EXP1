@@ -92,7 +92,22 @@ and successfully implemented using Verilog HDL.
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
+ 7. Viva-Voce Questions
 
+   What is Boolean function minimization?
+   What is a minterm?
+   What is a Karnaugh map?
+   Why is Boolean minimization required?
+   What are universal gates?
+   What is the difference between SOP and POS?
+   What is the purpose of a Verilog testbench?
+   Why is a VCD file generated?
+   What is the purpose of ./simv?
+   What is the purpose of DVE?
+   What is the difference between simulation and synthesis?
+   Why are A and C absent from the minimized expression?
+   What is the purpose of $dumpfile?
+   What is the purpose of $dumpvars?
 Result
 Thus, the Boolean function was minimized, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
 
